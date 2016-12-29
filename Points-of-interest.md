@@ -61,3 +61,5 @@
 * de young museum (observation deck is free) 
 * closed to cars on Sunday 
 
+## Nob Hill
+* Grace Cathedral (big cathedral with a big labyrinth) 
