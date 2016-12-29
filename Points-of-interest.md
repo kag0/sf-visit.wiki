@@ -11,6 +11,7 @@
 * taqueria Cancun (burritos)
 * theatre
 * misc cheap Mexican grocery stores
+* The Armory (National guard armory turned kinky porn studio)
 
 ## Chinatown
 * dragon gate (landmark)
