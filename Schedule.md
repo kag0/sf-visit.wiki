@@ -1,5 +1,6 @@
 Things that need doing but don't have an assigned time:
 * ride cable car from U square to ghirardelli square (night)
+* ride bike across golden gate bridge (day or morning before N's work)
 
 | Day       | Time               | Plan A                                                 | Plan B                                            |   |
 |-----------|--------------------|--------------------------------------------------------|---------------------------------------------------|---|
