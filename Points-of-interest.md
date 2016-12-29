@@ -48,12 +48,13 @@
 * the bird (casual cheap fried chicken sandwiches, mmm)
 
 ## Union Square 
- * Union square (landmark, Christmas tree, ice skating) 
+* Union square (landmark, Christmas tree, ice skating) 
 * Westfield (big indoor mall) 
 * hotels, stores, shopping, etc 
 * Sears fine food (almost a diner, but more homey)
 * Lori's diner (SF chain)
 * Pinecrest diner (old school, non chain)
+* [Secret improv society](http://secretimprov.com/index.html)
 
 ## Golden Gate Park 
 * de young museum (observation deck is free) 
