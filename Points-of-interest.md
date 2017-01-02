@@ -9,6 +9,7 @@
 * Dolores park (weekend day lounging and picnic)
 * bi rite ice cream and sandwiches to go
 * taqueria Cancun (burritos)
+* Alamo Drafthouse
 * theatre
 * misc cheap Mexican grocery stores
 * The Armory (National guard armory turned kinky porn studio)
@@ -76,3 +77,4 @@
 ## Richmond 
 * Sutro baths 
 
+* Escape the room
