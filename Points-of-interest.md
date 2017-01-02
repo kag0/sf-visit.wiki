@@ -67,3 +67,6 @@
 ## Fisherman's Wharf
 * all the tourist stuff
 * F line street car (historic street cars from all over the world, goes to Castro, can board or leave anywhere along market st)
+
+## between castro, mission, market 
+* It's tops (soda fountain, stuffed waffles)
