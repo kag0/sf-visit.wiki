@@ -63,6 +63,7 @@
 
 ## Nob Hill
 * Grace Cathedral (big cathedral with a big labyrinth) 
+* Cable car museum (free)
 
 ## Fisherman's Wharf
 * all the tourist stuff
