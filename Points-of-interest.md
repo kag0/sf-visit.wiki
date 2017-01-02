@@ -72,3 +72,7 @@
 
 ## between castro, mission, market 
 * It's tops (soda fountain, stuffed waffles)
+
+## Richmond 
+* Sutro baths 
+
