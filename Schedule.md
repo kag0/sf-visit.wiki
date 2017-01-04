@@ -9,6 +9,7 @@ Things that need doing but don't have an assigned time:
 |           | 18xx               | FOOD                                                   |                                                   |   |
 |           | night              | something                                              |                                                   |   |
 | Thursday  |                    |                                                        |                                                   | N will probably take part of time off work |
+| | | Bike ride through fisherman's wharf, across GG bridge, to SaucyTostito ferry |  |
 | Friday    |                    |                                                        |                                                   |   |
 | Saturday  |                    |                                                        |                                                   |   |
 |           | erly in the moring | breakfast/brunch, perhaps sears fine food              | sleep                                             |   |
